@@ -1,0 +1,19 @@
+[client]
+# 隐藏 "Deploy" 按钮，精简工具栏
+toolbarMode = "minimal"
+
+[theme]
+# 暗色主题
+base = "dark"
+primaryColor = "#26a69a"
+backgroundColor = "#0e1117"
+secondaryBackgroundColor = "#262730"
+textColor = "#fafafa"
+
+[server]
+# 避免每次改动自动重载（按 R 手动刷新）
+runOnSave = false
+
+[browser]
+# 浏览器标签页标题
+gatherUsageStats = false

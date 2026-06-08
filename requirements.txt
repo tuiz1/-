@@ -1,0 +1,38 @@
+# ============================================
+# Crypto Trading System - Dependencies
+# ============================================
+
+# Exchange API
+ccxt>=4.4.0
+
+# Async support for real-time WebSocket data
+# Note: ccxt.pro requires a separate license for production use
+# For development, ccxt's free tier is sufficient
+
+# Data processing
+pandas>=2.2.0
+numpy>=1.26.0
+
+# Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.20.0
+
+# Configuration
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+
+# CLI
+typer>=0.12.0
+rich>=13.7.0
+
+# Logging
+loguru>=0.7.0
+
+# Dashboard
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# Utilities
+websocket-client>=1.8.0
+python-dateutil>=2.9.0
